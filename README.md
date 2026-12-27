@@ -5,17 +5,6 @@ Sou Desenvolvedor focado em ecossistemas de alta performance, atualmente atuando
 
 ---
 
-## 📈 Atividade de Desenvolvimento (Ambiente Profissional)
-
-Como minhas contribuições atuais ocorrem em repositórios privados da organização, compilei os dados de atividade para demonstrar meu ritmo e impacto técnico:
-
-### 🟩 Heatmap de Contribuições - 2025
-![Heatmap de Atividade](svgviewer.svg)
-
-*Visualização do volume diário de commits em projetos core da Avitaseg.*
-
----
-
 ## 🛠 No que tenho trabalhado?
 
 - **Back-end & APIs:** Arquitetura de microserviços e jobs com `.NET Core`.
